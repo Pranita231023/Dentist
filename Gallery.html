@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | Ethereal Dental</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface": "#f7f9fb",
+              "secondary-container": "#58cafe",
+              "on-primary-container": "#f4fffb",
+              "outline": "#717786",
+              "tertiary-container": "#c64f00",
+              "outline-variant": "#c1c6d7",
+              "surface-container": "#eceef0",
+              "background": "#f7f9fb",
+              "on-secondary-fixed-variant": "#004d67",
+              "on-secondary-fixed": "#001e2b",
+              "surface-container-high": "#e6e8ea",
+              "error": "#ba1a1a",
+              "on-tertiary": "#ffffff",
+              "primary-container": "#198374",
+              "on-tertiary-container": "#fffbff",
+              "tertiary-fixed-dim": "#ffb695",
+              "on-primary": "#ffffff",
+              "primary": "#00685c",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#005047",
+              "error-container": "#ffdad6",
+              "on-primary-fixed": "#00201b",
+              "on-secondary-container": "#005370",
+              "tertiary": "#9e3d00",
+              "on-surface": "#191c1e",
+              "inverse-primary": "#7ad7c6",
+              "secondary-fixed-dim": "#75d1ff",
+              "surface-tint": "#006b5e",
+              "surface-variant": "#e0e3e5",
+              "inverse-on-surface": "#eff1f3",
+              "on-background": "#191c1e",
+              "on-secondary": "#ffffff",
+              "primary-fixed-dim": "#7ad7c6",
+              "on-surface-variant": "#414754",
+              "secondary-fixed": "#c2e8ff",
+              "surface-dim": "#d8dadc",
+              "surface-container-highest": "#e0e3e5",
+              "on-tertiary-fixed-variant": "#7c2e00",
+              "inverse-surface": "#2d3133",
+              "surface-bright": "#f7f9fb",
+              "on-error-container": "#93000a",
+              "surface-container-low": "#f2f4f6",
+              "primary-fixed": "#97f3e2",
+              "secondary": "#006688",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed": "#ffdbcc",
+              "on-tertiary-fixed": "#351000"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-auto-rows: 250px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-header shadow-sm shadow-teal-900/5 transition-all duration-300">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-teal-700 dark:text-teal-400" data-icon="dentistry">dentistry</span>
+<span class="text-xl font-headline font-bold tracking-tight text-teal-800 dark:text-teal-200">Ethereal Dental</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-inter font-medium hover:opacity-90 transition-all" href="index.html">Home</a>
+<a class="text-slate-600 font-inter font-medium hover:opacity-90 transition-all" href="About.html">About</a>
+<a class="text-slate-600 font-inter font-medium hover:opacity-90 transition-all" href="Services.html">Services</a>
+<a class="text-teal-700 font-bold font-inter transition-all" href="Gallery.html">Gallery</a>
+<a class="text-slate-600 font-inter font-medium hover:opacity-90 transition-all" href="contact.html">Contact</a>
+</nav>
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-6 py-2 rounded-lg font-bold hover:opacity-90 transition-all">
+                Book Now
+            </button>
+</div>
+</header>
+<main class="pt-24 pb-32">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-6 py-12">
+<div class="flex flex-col md:flex-row items-end justify-between gap-6 mb-16">
+<div class="max-w-2xl">
+<span class="text-primary font-bold tracking-widest text-xs uppercase block mb-4">Visual Excellence</span>
+<h1 class="text-5xl font-headline font-extrabold text-on-background leading-tight mb-6">
+                        The Sanctuary of <span class="text-primary">Perfect Smiles</span>
+</h1>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                        Explore our curated gallery showcasing the intersection of clinical precision and aesthetic artistry. From our serene interiors to transformative patient results.
+                    </p>
+</div>
+<!-- Category Filter Chips -->
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 rounded-full bg-secondary text-on-secondary font-medium transition-all">All</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-secondary-fixed transition-all">Clinic</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-secondary-fixed transition-all">Treatments</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-secondary-fixed transition-all">Results</button>
+</div>
+</div>
+<!-- Bento Gallery Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Large Feature Image -->
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Modern dental clinic waiting area with soft teal accents, white marble floors, and minimalist furniture in a serene luxury atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQHbJXciYjNzWogewc99BoqfgudMZR1T2u8-tMzNZ6B4PaOv2CRchR4r1EEBclFIgbJGWB66hMqWnuzZCYemJTr2H0DJ90DD3vpcgUpYaLTXH2Q517T6ckDLpEfC0G8UbnzRqNS8JxQ2xfer4SBhAMmb440170-ykbYxD89SOyWnKEOLsM9zv9qnOmC_Qj0cbWRpRA-ANa7UlZjO-6JcmA_5evcY4TxoQQoxa3pj-GjFCxuaiBKcDwAm4OagzpUnM9HHremsQOdQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-8">
+<div>
+<span class="text-white/80 text-sm font-medium">Clinic Interior</span>
+<h3 class="text-white text-2xl font-headline font-bold">The Main Atrium</h3>
+</div>
+</div>
+</div>
+<!-- Treatment Room -->
+<div class="md:col-span-1 md:row-span-1 relative group overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Cutting edge dental treatment room with ergonomic leather chair and high-tech medical monitors in a bright airy space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATiBk6l-_yPNwdF_6cXnhMmSP7yDMV1C9LVkiwCjuVFWWEV4Rb9nVJALIf4Bz1oonS2-ErU_sDVVHAeDUuklTR6yfk_sBYwuJ_4PeEfiQkphWj8g1F0aJ7d8gpnCrgF1hC2ZKaSHqsCHrN3ae5S-0RFhUhmnR9REUcU3tzcrFe_Mnvti53TUV_wImpsH2S2jzCTjrbfQdsIi9frd6kHNLLKkCJ7QPEp7UEspwAdwzdbB3SgWuf-WCRrgX9ajia7aQaiYMyYmLtsw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<span class="text-white font-headline font-bold">Treatment Suite A</span>
+</div>
+</div>
+<!-- Equipment -->
+<div class="md:col-span-1 md:row-span-1 relative group overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Extreme close up of professional dental tools and modern imaging equipment in a clean clinical setting with teal lighting accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsfVCEOrsPQ5ULKgOFwwcz8NeRmudDNXciBpqzSQ33BxpNPtiK-ta2l8La6i1lThjN60XgqGnXItp6CXqsna70CWExKBg52MW7LjQlJWdQt8ltL7mSfUqfjGMYVDKlRrWmHT9mAsJRVpRjLFcX3KgH5BThKbwRRpyrwYWboh5TRRc91_YTSVu4SvsyDrMQyd3K2F7eJs10LJVeA8vxbHQTY_N2A3bmeJ1k42STvwlG-_oT_AY4xKjFTaRYY8fA5CvfT1OpbCTS4g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<span class="text-white font-headline font-bold">Modern Equipment</span>
+</div>
+</div>
+<!-- Before & After 1 -->
+<div class="md:col-span-2 md:row-span-1 relative group overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<div class="grid grid-cols-2 h-full">
+<img class="w-full h-full object-cover border-r border-white/20" data-alt="Macro photo of teeth before aesthetic dental treatment showing natural imperfections and slight discoloration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCwhOvp8LEln0sUWZ9p1-NqueOcvorTZbvQIA9DPDYO5BNQHIiSArScL6h4Ed2qnlo9GAxU5Hl1Z1cbp0_Sm4DtOV6aGhZy7kABVRM94nPi4hWXIOFEXcHRtLOrZf8KOmWAfQN0jiP6BMNjvC7D_pMt9-v3voVLfbbZeLdxGiZgU-EwiwWzIGTOWdKRYW8rAWFveyp29i_AhJLWiVEk5ksdliKpj-9WECFEwkL0MoRg-R2qbx7ighhurTB5HnnrypwQgdi70HNyA"/>
+<img class="w-full h-full object-cover" data-alt="Macro photo of perfectly aligned bright white teeth after professional veneers treatment showing natural texture and shine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeYzaFiSXJj1h_-D5gXQefZ4QjEe79KclZuavRt-jWyHOvn4Gx8MlkMBIZeqaRAtszFNFNSZxATso014ElNcGvIz-XzvsW6DTyZ7gd0m3ISXpMxcn9ilzf4j9XPj1agCGrpZegZbKp1h66qci08hLrpYtaWbBPjJJRgL8bl0UerEVjkMEs4yxKyvsbGt4v_z_UgSdv9Rqd6PN9up63htoWSuRG5560KSD-CM9Yq7gdyXCOYBgI6NHFLrFd4EEOaRPYY5iIjWWypA"/>
+</div>
+<div class="absolute top-4 left-4 bg-primary/90 text-white text-[10px] uppercase font-bold px-3 py-1 rounded-full">Results: Veneers</div>
+</div>
+<!-- Detail Shot -->
+<div class="md:col-span-1 md:row-span-2 relative group overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up portrait of a smiling patient with radiant white teeth in soft natural sunlight showcasing confidence and happiness" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6JfX0FeZ2PsKfWK-rUTFKiUisOboFdBJY0aZKO2RKk5L9RUVGm8Hi1i5DqgEeh2bDQGgBrTeT3A8DgyIMnM_buAuEx4PE4xPd336cnRQTD5Df4V0f3mPCgMRqjh-bbhxxQpWhPwJMhHsj9JGHOVdflkh5kNpkc7ik6Q_MASrNPFUGwBJTIC91xNrYaqWcpGrWUaTWC2MpJ5havcgMgx_5sm88cX6I3Fpgpf6P9VppEBz52lc6JFCqKxIyMy1KGxCtRpNczojKtw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<h3 class="text-white font-headline font-bold text-lg">Patient Success</h3>
+</div>
+</div>
+<!-- Laboratory -->
+<div class="md:col-span-1 md:row-span-1 relative group overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="In-house dental laboratory with technician working on a digital scan model in a precise medical environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAinukFULZ0LO1uCMo1D54pY2HEwCPOfwTgf-pLMJkVkghSbwnt_TKu8t4RuPTvO0DXt-PTsNeNmPUDnO33fKRaKkgq_56WY_jMJ7xj5aR1L4oKNNUYEUdpZfhLt93aw6w_KlUkcRZ91JZ34LvwGKQdaZQ2c_nAb9tCvzjj1asg9XbD6h3SMotg3k9nbUW87xpPntK9O7JBqz5OVEE-K1_JXQfD0c-2pvkMgWb22nQ-Ph1pgiAdGe5WkTeyenkMfzDWABJnC20yHQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<span class="text-white font-headline font-bold">On-site Lab</span>
+</div>
+</div>
+<!-- Relaxation Lounge -->
+<div class="md:col-span-2 md:row-span-1 relative group overflow-hidden rounded-xl bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Luxury patient recovery lounge with soft seating, warm lighting, and a refreshments bar overlooking a peaceful garden view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAllkQHFes0VRSrLA1fSKXX50_j7LUxc0TPoANKrIVllU8CHg8Gh4fjOcHAB-5IKBsWO6CXs3mWzwgN1x9PrQ55R8NV8mB1blj32xef5bHPCq-4niMXJKj7dvIU8s8kTgNN--IJg9XBHiNMrpkhzo5yz5QpVvlGfBN4gOKkg3MG40i2Apd_qrqTXFhN3z_VS_H0Dk3858GZEPh89F7PlpzRZqtyjl1rU74k1qxjyQOT8Z5QlPqzMW5tm4MGxcSRHfwotVQ835jDPg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<h3 class="text-white font-headline font-bold text-lg">Recovery Lounge</h3>
+</div>
+</div>
+</div>
+<!-- Lightbox Overlay (Hidden/Visual representation) -->
+<div class="hidden fixed inset-0 z-[60] bg-on-background/95 flex items-center justify-center p-4 md:p-12">
+<button class="absolute top-8 right-8 text-white hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-4xl">close</span>
+</button>
+<div class="max-w-5xl w-full h-full flex flex-col items-center justify-center gap-6">
+<img class="max-h-[707px] w-auto rounded-lg shadow-2xl" data-alt="Full screen high resolution view of the dental clinic interior with crisp details and professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlL5tGp7jIyMFc0a8pe9iBeEmsJynfNleL7UXxVU0fMYxN_OLC-dSHezB12xzK2QhymR3jfj1o_d769GrFC-gdOKTXl5dq_Kd_fyhvnlIJ0NFuchHflca1IQGnRRavA9pq1xk01uHyqAoD1-KVGb3oGkb_g7fIukToD4oob8S82x9yWIy9j1mizr0gU3fpMBJ9sHcQyZ_rruqwBb1vTtcVtzncBjeKBC0ikbG7KhnFetsod7yh0AvF4yl5L_0mJW-uNLzbGT-k2A"/>
+<div class="text-center">
+<h4 class="text-white text-2xl font-headline font-bold mb-2">The Main Atrium</h4>
+<p class="text-slate-400">Our welcoming space designed to reduce dental anxiety from the moment you arrive.</p>
+</div>
+</div>
+<button class="absolute left-8 top-1/2 -translate-y-1/2 text-white hover:text-primary">
+<span class="material-symbols-outlined text-5xl">chevron_left</span>
+</button>
+<button class="absolute right-8 top-1/2 -translate-y-1/2 text-white hover:text-primary">
+<span class="material-symbols-outlined text-5xl">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- CTAs Section -->
+<section class="max-w-7xl mx-auto px-6 py-12">
+<div class="bg-primary-container rounded-2xl p-12 relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8">
+<!-- Abstract background pattern -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg fill="none" height="100%" viewbox="0 0 400 400" width="100%">
+<circle cx="200" cy="200" r="150" stroke="white" stroke-width="2"></circle>
+<circle cx="200" cy="200" r="100" stroke="white" stroke-width="1"></circle>
+</svg>
+</div>
+<div class="relative z-10 text-center md:text-left">
+<h2 class="text-3xl font-headline font-bold text-on-primary-container mb-2">Ready to transform your smile?</h2>
+<p class="text-on-primary-container/80">Schedule your comprehensive consultation today.</p>
+</div>
+<div class="relative z-10 flex gap-4">
+<button class="bg-white text-primary px-8 py-3 rounded-lg font-bold hover:bg-surface transition-all">Book Online</button>
+<button class="border border-white/30 text-white px-8 py-3 rounded-lg font-bold hover:bg-white/10 transition-all">View All Services</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto p-10 bg-slate-50 dark:bg-slate-950 border-t border-slate-200/20">
+<div class="max-w-7xl mx-auto flex flex-col items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-teal-700" data-icon="dentistry">dentistry</span>
+<span class="text-lg font-manrope font-bold text-slate-800 dark:text-slate-200">Ethereal Dental</span>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-500 hover:text-teal-500 font-inter text-sm transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-teal-500 font-inter text-sm transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-teal-500 font-inter text-sm transition-colors" href="#">Patient Portal</a>
+</div>
+<p class="text-slate-400 font-inter text-sm text-center">
+                © 2024 The Clinical Ethereal. All rights reserved.
+            </p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-2 py-3 bg-white dark:bg-slate-900 shadow-[0_-4px_20px_rgba(0,104,92,0.06)] z-50 rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-slate-500 px-3 py-1 hover:bg-slate-50 transition-transform scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-inter font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 px-3 py-1 hover:bg-slate-50 transition-transform scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+<span class="text-[10px] font-inter font-medium">About</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 px-3 py-1 hover:bg-slate-50 transition-transform scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+<span class="text-[10px] font-inter font-medium">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-teal-50 text-teal-700 rounded-xl px-3 py-1 transition-transform scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="text-[10px] font-inter font-medium">Gallery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 px-3 py-1 hover:bg-slate-50 transition-transform scale-95 active:scale-90" href="#">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="text-[10px] font-inter font-medium">Contact</span>
+</a>
+</nav>
+</body></html>
